@@ -3,7 +3,7 @@
 
 package:
   name: r-ggrastr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: abec7e12b228eaa8999a3728b6cadf48a93d3a1cf81e5df804d64751408610bb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
